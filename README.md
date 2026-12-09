@@ -1,66 +1,44 @@
-# Karan Brahmbhatt — ECS 501 ePortfolio
+# Karan Brahmbhatt | Personal ePortfolio
 
-A responsive, two-page personal ePortfolio built with HTML, CSS, and a small amount of JavaScript. No build tools, frameworks, or paid hosting needed.
+A collection of my projects, professional experience, and learning as I pursue a Master of Engineering in Applied Data Science at the University of Victoria.
 
-## Pages
-- `index.html`: introduction, education, employment and community experience, projects, reflections, artifact links, contact.
-- `case-studies.html`: three written project artifacts plus ProduCast screenshots and learning reflections.
-- `styles.css`: desktop and mobile styles.
-- `script.js`: mobile navigation and footer year.
+**[Visit my ePortfolio](https://karanbe17.github.io/karan-eportfolio/)** · [LinkedIn](https://www.linkedin.com/in/karan-brahmbhatt-b43b3126b/) · [GitHub](https://github.com/karanbe17)
 
-## How to preview
-Double-click `index.html` to open it in a browser. Use the navigation to visit projects and their case studies. You can also run a basic local server with `python3 -m http.server 8000` and visit `http://localhost:8000`.
+## About me
 
-## Publish on GitHub Pages
-1. Sign in to GitHub and create a **public** repository, for example `karan-eportfolio`.
-2. Upload `index.html`, `case-studies.html`, `styles.css`, and `script.js` to the repository root. Do not upload only the ZIP.
-3. Open **Settings → Pages** in that repository.
-4. Under **Build and deployment**, choose **Deploy from a branch**. Choose branch `main`, folder `/(root)`, and save.
-5. GitHub will show your Pages site URL when published. For your username `karanbe17` and a repository named `karan-eportfolio`, the expected address is `https://karanbe17.github.io/karan-eportfolio/`.
-6. Visit the published site and test the Projects, Artifacts, LinkedIn, and Email links on desktop and mobile. Submit the actual public URL to Brightspace.
+I'm interested in applying data science and software development to practical problems. My background includes a B.Tech. in Computer Science and Engineering from Indus University, an AI/ML internship at Bacancy Technology, and work as a teaching assistant at UVic. I enjoy understanding how systems work, building useful applications, and explaining technical ideas clearly.
 
-## Resume feedback incorporated
-- LinkedIn is linked as a readable label rather than showing the full address.
-- The introduction focuses on an Applied Data Science student with relevant project/internship experience.
-- Experience is described concretely without invented metrics.
-- Project descriptions separate purpose, contribution, tools, and learning.
-- The layout uses clear sections and readable spacing.
-- The resume lists `karanbe17@gmail.com`, while the site uses the previously supplied professional email `karan.brahmbhatt.work@gmail.com`. Verify which one to publish.
-- The GitHub username was supplied by the user; the account and site have not been independently verified.
+## Featured projects
 
-## Before submitting — confirm the facts
-The page is a careful draft based on information you provided. Review dates, job titles, project scope, and personal reflections so they accurately describe your experience. Do not publish unsupported claims.
+### ProduCast — Film Casting & Production Network
+An interoperable film casting and production knowledge-graph platform that connects films, performers, directors, studios, awards, and professional collaborations. The project developed from conceptual entity–relationship modelling and normalized relational storage to an RDF/OWL knowledge graph queried with SPARQL and stored in OpenLink Virtuoso, with a FastAPI application.
 
-## Strongly recommended additional artifacts
-The rubric rewards showing original evidence, not only project descriptions. Add at least **two** of the following to improve the Artifacts section:
-- A screenshot or short demo video of CloudArc or WhatsApp automation.
-- A sanitised CSC 501 entity-relationship/data model diagram or excerpt of the project report.
-- A code repository link that does not contain passwords, tokens, private datasets, or other personal data.
-- A screenshot of your CSC 105 learning resource/lab material that you are permitted to share.
-- A resume PDF without private identifiers you do not want online.
+**Technologies:** RDF, OWL, SPARQL, Virtuoso, FastAPI, SQLite, Flask  
+**[Source code](https://github.com/karanbe17/film-talent-kg)**
 
-To include a screenshot, save it in a new folder `assets/` and insert an `<img src="assets/your-image.png" alt="Descriptive alternative text">` in the matching project section. Keep source files and reports to which you have sharing rights only. Do not upload your student number, grades, private assignment instructions, or anyone else's information.
+### CloudArc — Cloud Kitchen Operations Platform
+A full-stack application connecting restaurant operations, customer ordering, and delivery-partner workflows through a shared backend.
 
-## Current content limitations
-- Written case studies are **new portfolio summaries**, not original project screenshots or course deliverables.
-- Specific implementation details, internship achievements, awards, and teammate feedback were not invented.
-- The volunteering/outreach internship is listed as community experience; if you have separate volunteer or extracurricular roles, add them.
-- No headshot has been added, because no photo was supplied.
+**Technologies:** React, Flask, SQLite, REST APIs, JWT  
+**[Source code](https://github.com/karanbe17/CloudArc)**
 
-## Checklist against the 14-mark rubric
-- About me, education, work, community experience: included.
-- Industry/academic projects with objectives, approach, learning: included.
-- Artifacts: 3 internal case studies included, **original media and reports still recommended**.
-- Reflection: included in project case studies and dedicated Learning section.
-- Clarity, language, visual formatting: included, responsive design.
+### WhatsApp Web Automation
+A messaging workflow application that reads contact information from Excel and uses browser automation to manage personalized messages through a React interface and Python backend.
 
-Note: this project is not connected to GitHub and has not been published automatically. Publishing requires access to your GitHub account.
+**Technologies:** Python, Flask, Selenium, Excel, React
 
-## Evidence added December 2026
-- Three user-supplied ProduCast screenshots in `assets/`, showing the overview, film catalogue, and actor–director collaborations view. They are used in the homepage and project case study.
-- CloudArc source-code link: https://github.com/karanbe17/CloudArc (supplied by portfolio owner; repository availability was not independently verified).
-- ProduCast is presented alongside CloudArc and WhatsApp Web Automation as a full project, including the relational-to-Semantic-Web progression and its GitHub repository.
-- Keep the three screenshots together with the HTML when uploading. The images are part of the published website.
-- Review that screenshots contain no private information before making the repository public.
+## Experience and learning
 
-ProduCast repository: https://github.com/karanbe17/film-talent-kg
+- **Teaching Assistant, University of Victoria:** Supporting CSC 105 students with Python, Excel, HTML, and CSS.
+- **AI/ML Intern, Bacancy Technology:** Practising structured technical workflows, data handling, teamwork, and quality checks.
+- **Fundraising & Outreach Intern, Muskurahat Foundation:** Developing communication skills while supporting outreach for children's education.
+
+My portfolio includes project screenshots, case studies, and reflections on data modelling, communication, and the process of learning through practical work.
+
+## Portfolio website
+
+This is a responsive static website built with HTML, CSS, and JavaScript. The homepage is `index.html`, with expanded project write-ups in `case-studies.html` and original ProduCast screenshots in `assets/`.
+
+---
+
+*Turning curiosity into ideas, and ideas into solutions.*
